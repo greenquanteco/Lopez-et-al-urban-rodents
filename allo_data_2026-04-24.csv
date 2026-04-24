@@ -1,0 +1,1140 @@
+site,date,species,sex,mass,length,tag,u_ind
+beach ,6/1/2023,pele,m,16.5,142,589,pele_0589
+beach ,6/2/2023,pele,m,16.5,142,589,pele_0589
+beach ,5/31/2023,pele,m,18,142,589,pele_0589
+beach ,6/1/2023,pele,f,17.5,138,598,pele_0598
+beach ,6/2/2023,pele,f,17.5,138,598,pele_0598
+beach ,6/2/2023,pele,m,,,589,pele_0589
+beach ,5/31/2023,blca,f,17,100,no tag,blca_no tag
+beach ,5/30/2023,pele,f,16,130,393,pele_0393
+beach ,5/30/2023,pele,m,21,155,588,pele_0588
+beach ,6/2/2023,pele,f,9,113,393,pele_0393
+beach ,5/31/2023,pele,f,15,136,393,pele_0393
+beach ,6/2/2023,NA,NA,NA,NA,vo,NA_vo
+beach ,5/31/2023,pele,m,17,142,587,pele_0587
+beach ,5/30/2023,pele,m,17,136,587,pele_0587
+beach ,5/30/2023,pele,f,16,125,362,pele_0362
+beach ,5/31/2023,pele,f,17,121,362,pele_0362
+beach ,6/1/2023,pele,f,16,120,362,pele_0362
+beach ,6/2/2023,pele,f,16,125,362,pele_0362
+beach ,6/2/2023,pele,f,16,120,362,pele_0362
+beach ,5/31/2023,pele,f,20,145,596,pele_0596
+beach ,5/30/2023,pele,m,16.5,134,396,pele_0396
+beach ,5/31/2023,pele,f,25,150,682,pele_0682
+beach ,5/31/2023,pele,m,15,130,396,pele_0396
+beach ,6/1/2023,pele,f,23.5,160,582,pele_0582
+beach ,6/2/2023,pele,f,23.5,160,582,pele_0582
+beach ,6/1/2023,pele,m,17,135,396,pele_0396
+beach ,6/2/2023,pele,m,17,135,396,pele_0396
+beach ,5/31/2023,pele,m,16,135,584,pele_0584
+beach ,5/30/2023,pele,f,21.5,154,578,pele_0578
+cb,6/14/2023,pego,m,28,175,306,pego_0306
+cb,6/16/2023,pego,m,29.5,,306,pego_0306
+cb,6/13/2023,pego,m,19,145,167,pego_0167
+cb,6/14/2023,pego,,,,167,pego_0167
+cb,6/14/2023,pego,f,27,168,577,pego_0577
+cb,6/15/2023,sihi,m,85.5,233,170,sihi_0170
+cb,6/15/2023,pego,m,26.5,177,166,pego_0166
+cb,6/16/2023,pego,m,29,164,166,pego_0166
+clark,6/9/2023,pele,m,17.5,145,599,pele_0599
+clark,6/10/2023,pele,m,16,131,599,pele_0599
+clark,6/9/2023,pele,f,18,135,579,pele_0579
+clark,6/10/2023,pele,f,20,146,343,pele_0343
+clark,6/7/2023,pele,m,18,150,333,pele_0333
+clark,6/10/2023,pele,f,11.5,120,502,pele_0502
+clark,6/10/2023,pele,m,18.5,150,157,pele_0157
+clark,6/7/2023,pele,m,12.5,126,382,pele_0382
+clark,6/8/2023,pele,m,12,120,382,pele_0382
+clark,6/10/2023,pele,m,16,144,519,pele_0519
+clark,6/8/2023,pele,m,19,135,333,pele_0333
+clark,6/10/2023,pele,m,13.5,130,382,pele_0382
+clark,6/7/2023,pele,m,17,140,390,pele_0390
+clark,6/8/2023,pele,m,14,140,390,pele_0390
+clark,6/9/2023,pele,m,15,137,390,pele_0390
+clark,6/7/2023,pele,m,16,144,383,pele_0383
+clark,6/9/2023,pele,m,18,123,383,pele_0383
+clark,6/10/2023,pele,m,14,135,390,pele_0390
+clark,6/7/2023,pele,m,20,138,391,pele_0391
+clark,6/8/2023,pele,m,19.5,132,391,pele_0391
+clark,6/10/2023,pele,m,19.5,135,391,pele_0391
+clark,6/7/2023,pele,f,19.5,154,317,pele_0317
+clark,6/8/2023,pele,f,22,145,317,pele_0317
+clark,6/9/2023,pele,f,20,150,317,pele_0317
+clark,6/9/2023,pele,u,20,140,174,pele_0174
+clark,6/7/2023,pele,f,18.5,148,175,pele_0175
+clark,6/8/2023,pele,f,20.5,139,174,pele_0174
+clark,6/10/2023,pele,,19.5,,174,pele_0174
+clark,6/7/2023,pele,m,23,149,174,pele_0174
+clark,6/8/2023,pele,m,21,139,175,pele_0175
+clark,6/9/2023,pele,u,19.5,140,175,pele_0175
+clark,6/10/2023,pele,f,15,134,575,pele_0575
+clark,6/10/2023,pele,f,14.5,141,586,pele_0586
+clark,6/8/2023,pele,f,15,130,586,pele_0586
+clark,6/9/2023,pele,f,15.5,153,575,pele_0575
+clark,6/9/2023,pele,f,15,130,586,pele_0586
+clark,6/8/2023,pele,f,23,152,172,pele_0172
+clark,6/10/2023,pele,f,23,163,172,pele_0172
+clark,6/8/2023,pele,m,21,145,580,pele_0580
+clark,6/10/2023,pele,m,20,160,580,pele_0580
+clark,6/7/2023,pele,f,19,155,173,pele_0173
+clark,6/10/2023,pele,f,20,160,173,pele_0173
+clark,6/9/2023,pele,m,16,136,501,pele_0501
+clark,6/10/2023,pele,m,15,145,501,pele_0501
+clark,6/7/2023,pele,f,20.5,165,172,pele_0172
+clark,6/9/2023,pele,f,21.5,152,172,pele_0172
+clark,6/9/2023,pele,m,21,160,580,pele_0580
+clark,6/10/2023,pele,m,15,135,522,pele_0522
+clark,6/9/2023,pele,m,19.5,142,511,pele_0511
+clark,6/9/2023,pele,f,16,133,510,pele_0510
+clark,6/10/2023,pele,f,16.5,141,510,pele_0510
+clark,6/10/2023,pele,,,,511,pele_0511
+clark,6/8/2023,pele,m,15.5,130,585,pele_0585
+clark,6/9/2023,pele,m,15,133,585,pele_0585
+clark,6/10/2023,pele,m,14,144,585,pele_0585
+clark,6/9/2023,pele,m,15,143,597,pele_0597
+clark,6/7/2023,pele,m,15,136,597,pele_0597
+clark,6/8/2023,pele,m,17.5,140,597,pele_0597
+disc,7/25/2023,pele,m,21,150,1530,pele_1530
+disc,7/25/2023,pele,f,15,135,1535,pele_1535
+disc,7/28/2023,pele,f,14,135,1535,pele_1535
+disc,7/26/2023,pele,m,21,155,1530,pele_1530
+disc,7/27/2023,pele,m,21,140,1530,pele_1530
+disc,7/27/2023,pele,m,15.5,140,1588,pele_1588
+disc,7/28/2023,pele,f,17,145,1547,pele_1547
+disc,7/25/2023,pele,f,19.5,155,1547,pele_1547
+disc,7/25/2023,pele,m,14.5,142,1588,pele_1588
+disc,7/26/2023,pele,f,18,145,1547,pele_1547
+disc,7/28/2023,pele,m,16,130,1530,pele_1530
+disc,7/27/2023,pele,f,16.5,153,1547,pele_1547
+disc,7/28/2023,pele,m,13.5,144,1588,pele_1588
+disc,7/27/2023,pele,m,15,143,1526,pele_1526
+disc,7/26/2023,pele,m,15,144,1526,pele_1526
+disc,7/27/2023,pele,f,15,140,1581,pele_1581
+disc,7/25/2023,pele,m,16,145,1526,pele_1526
+disc,7/25/2023,pele,f,14,145,1581,pele_1581
+disc,7/26/2023,pele,f,14.5,143,1581,pele_1581
+disc,7/27/2023,pele,f,21,150,1531,pele_1531
+disc,7/28/2023,pele,f,19,146,1531,pele_1531
+disc,7/28/2023,pele,m,14.5,143,1526,pele_1526
+disc,7/26/2023,pele,m,19,155,1716,pele_1716
+disc,7/27/2023,pele,m,20,141,1716,pele_1716
+disc,7/28/2023,pele,m,17.5,135,1716,pele_1716
+disc,7/27/2023,pele,f,18,143,1713,pele_1713
+disc,7/28/2023,pele,f,17.5,150,1713,pele_1713
+disc,7/26/2023,pele,f,19,144,1713,pele_1713
+disc,7/27/2023,pele,m,18.5,142,1548,pele_1548
+disc,7/28/2023,pele,f,10.5,136,1718,pele_1718
+disc,7/26/2023,pele,f,16.5,137,1718,pele_1718
+disc,7/27/2023,pele,f,15,133,1718,pele_1718
+disc,7/28/2023,pele,m,16,145,1548,pele_1548
+disc,7/26/2023,pele,f,16,140,1204,pele_1204
+disc,7/27/2023,pele,m,18,160,1206,pele_1206
+disc,7/28/2023,pele,m,20,169,1206,pele_1206
+disc,7/25/2023,pele,m,18.5,155,1206,pele_1206
+disc,7/25/2023,pele,m,17,141,1205,pele_1205
+disc,7/25/2023,pele,f,14.5,134,1204,pele_1204
+disc,7/26/2023,pele,m,20,160,1206,pele_1206
+disc,7/27/2023,pele,f,15.5,150,1204,pele_1204
+disc,7/28/2023,pele,f,17.5,142,1204,pele_1204
+disc,7/26/2023,pele,m,15.5,,1205,pele_1205
+disc,7/28/2023,pele,m,15,139,1540,pele_1540
+disc,7/27/2023,pele,m,15.5,145,1540,pele_1540
+disc,7/26/2023,pele,m,18,145,1540,pele_1540
+disc,7/25/2023,pele,m,17.5,154,1203,pele_1203
+disc,7/26/2023,pele,m,16,155,1203,pele_1203
+disc,7/27/2023,pele,m,15.5,160,1203,pele_1203
+disc,7/27/2023,pele,f,12,143,1202,pele_1202
+disc,7/28/2023,pele,m,14.5,158,1203,pele_1203
+disc,7/25/2023,pele,f,15.5,159,1202,pele_1202
+disc,7/26/2023,pele,f,15,149,1202,pele_1202
+disc,7/28/2023,pele,f,12,160,1202,pele_1202
+disc,7/25/2023,pele,m,24,159,1201,pele_1201
+disc,7/26/2023,pele,f,14,124,1549,pele_1549
+disc,7/27/2023,pele,f,13,125,1549,pele_1549
+disc,7/28/2023,pele,m,22.5,169,1201,pele_1201
+disc,7/28/2023,pele,f,11.5,125,1549,pele_1549
+disc,7/26/2023,pele,m,23.5,163,1201,pele_1201
+disc,7/27/2023,pele,f,24,140,1211,pele_1211
+expo,7/14/2023,pele,m,20,143,113,pele_0113
+expo,7/13/2023,pele,m,17,145,537,pele_0537
+expo,7/14/2023,pele,m,17,139,1576,pele_1576
+expo,7/14/2023,pele,f,19.5,152,1591,pele_1591
+expo,7/14/2023,tast,f,95,215,1592,tast_1592
+expo,7/11/2023,pele,m,21.5,152,533,pele_0533
+expo,7/12/2023,pele,f,20,155,535,pele_0535
+expo,7/13/2023,pele,f,22,165,138,pele_0138
+expo,7/14/2023,pele,m,18,144,537,pele_0537
+expo,7/11/2023,pele,f,21,145,535,pele_0535
+expo,7/11/2023,pele,f,22,160,138,pele_0138
+expo,7/13/2023,pele,f,22.5,161,535,pele_0535
+expo,7/14/2023,blca,f,16,101,,blca_0000
+expo,7/12/2023,pele,f,20.5,152,138,pele_0138
+expo,7/11/2023,pele,m,18,135,537,pele_0537
+expo,7/13/2023,pele,m,17.5,154,1576,pele_1576
+expo,7/11/2023,pele,m,19,150,136,pele_0136
+expo,7/14/2023,pele,m,20,158,152,pele_0152
+expo,7/13/2023,pele,f,19.5,150,141,pele_0141
+expo,7/12/2023,pele,m,22,154,152,pele_0152
+expo,7/13/2023,pele,m,17,158,152,pele_0152
+expo,7/14/2023,pele,f,20,155,141,pele_0141
+expo,7/14/2023,blca,m,14,,,blca_0000
+expo,7/14/2023,pele,m,22.5,150,129,pele_0129
+expo,7/14/2023,pele,f,18,140,147,pele_0147
+expo,7/12/2023,pele,m,21,139,129,pele_0129
+expo,7/11/2023,pele,m,22.5,140,129,pele_0129
+expo,7/11/2023,pele,f,16.5,147,133,pele_0133
+expo,7/13/2023,pele,f,21,152,147,pele_0147
+expo,7/14/2023,pele,f,20,133,133,pele_0133
+expo,7/13/2023,pele,m,23.5,140,132,pele_0132
+expo,7/13/2023,pele,f,18,159,1575,pele_1575
+expo,7/11/2023,pele,m,19,140,558,pele_0558
+expo,7/11/2023,pele,m,17.5,125,536,pele_0536
+expo,7/12/2023,pele,m,17.5,151,558,pele_0558
+expo,7/13/2023,pele,m,17.5,140,536/563,pele_536/563
+expo,7/14/2023,pele,f,21,140,1580,pele_1580
+expo,7/12/2023,pele,f,19,138,573,pele_0573
+expo,7/13/2023,pele,f,17,142,573,pele_0573
+expo,7/14/2023,pele,f,14,146,1578,pele_1578
+expo,7/13/2023,mipi,f,28.5,90,1598,mipi_1598
+expo,7/14/2023,pele,f,18,134,573,pele_0573
+expo,7/14/2023,pele,m,23,140,777,pele_0777
+expo,7/12/2023,mipi,m,20,105,1776,mipi_1776
+expo,7/14/2023,mipi,f,17,105,116,mipi_0116
+expo,7/13/2023,pele,m,17,147,1578,pele_1578
+expo,7/12/2023,pele,m,21.5,147,1777,pele_1777
+expo,7/13/2023,pele,m,20.5,150,1777,pele_1777
+expo,7/14/2023,pele,f,23,162,1599,pele_1599
+expo,7/11/2023,pele,f,17.5,153,142,pele_0142
+expo,7/11/2023,pele,m,17.5,134,534,pele_0534
+expo,7/13/2023,pele,f,21.5,169,1599,pele_1599
+expo,7/14/2023,pele,f,16,148,142,pele_0142
+expo,7/14/2023,pele,m,19,159,114,pele_0114
+expo,7/12/2023,mipi,f,27.5,105,1778,mipi_1778
+expo,7/12/2023,pele,f,17.5,150,142,pele_0142
+expo,7/13/2023,pele,m,,,,pele_0000
+expo,7/14/2023,tast,m,100.5,190,1586,tast_1586
+expo,7/12/2023,pele,f,18,133,132,pele_0132
+expo,7/14/2023,mipi,m,24,90,1585,mipi_1585
+expo,7/12/2023,pele,m,25.5,160,1779,pele_1779
+expo,7/14/2023,pele,m,27,161,1779,pele_1779
+expo,7/14/2023,pele,f,20,144,132,pele_0132
+expo,7/11/2023,pele,f,17.5,142,132,pele_0132
+expo,7/13/2023,pele,m,19,150,1600,pele_1600
+expo,7/14/2023,mipi,f,20,105,1550,mipi_1550
+expo,7/14/2023,pele,m,21.5,154,137,pele_0137
+expo,7/14/2023,pele,m,17,139,1596,pele_1596
+expo,7/11/2023,pele,f,18,140,135,pele_0135
+expo,7/12/2023,pele,m,21.5,162,137,pele_0137
+expo,7/12/2023,pele,f,17.5,142,135,pele_0135
+expo,7/13/2023,pele,f,17,144,135,pele_0135
+expo,7/14/2023,pele,,16,,,pele_0000
+expo,7/13/2023,pele,m,22.5,155,137,pele_0137
+expo,7/12/2023,pele,m,22.5,152,130,pele_0130
+expo,7/13/2023,mipi,f,29,100,1597,mipi_1597
+expo,7/13/2023,mipi,m?,27,105,1582,mipi_1582
+expo,7/11/2023,pele,m,17,147,562,pele_0562
+expo,7/12/2023,pele,f,17,141,148,pele_0148
+expo,7/13/2023,pele,m,17.5,144,562,pele_0562
+expo,7/14/2023,pele,f,16,,148,pele_0148
+expo,7/11/2023,pele,m,22,160,560,pele_0560
+expo,7/12/2023,pele,m,21.5,145,560,pele_0560
+expo,7/12/2023,pele,m,18.5,151,562,pele_0562
+expo,7/13/2023,pele,m?,16,143,148,pele_0148
+expo,7/14/2023,pele,m,18,146,562,pele_0562
+expo,7/11/2023,pele,m,21.5,120,556,pele_0556
+expo,7/12/2023,pele,f,22,120,556,pele_0556
+expo,7/13/2023,pele,f,24,142,131,pele_0131
+expo,7/13/2023,pele,m,19.5,144,560,pele_0560
+expo,7/14/2023,pele,m,21,137,560,pele_0560
+expo,7/14/2023,pele,m,21,127,556,pele_0556
+expo,7/11/2023,pele,f,22.5,154,146,pele_0146
+expo,7/11/2023,pele,m,16.5,154,131,pele_0131
+expo,7/12/2023,pele,f,26,145,131,pele_0131
+expo,7/12/2023,pele,m,19,147,146,pele_0146
+expo,7/13/2023,pele,m,22,132,556,pele_0556
+expo,7/11/2023,pele,m,21,150,532,pele_0532
+expo,7/14/2023,pele,f,22,150,131,pele_0131
+expo,7/13/2023,pele,m,21.5,154,532,pele_0532
+expo,7/13/2023,pele,f,24,170,1583,pele_1583
+expo,7/11/2023,pele,m,19.5,136,557,pele_0557
+expo,7/12/2023,pele,m,19.5,140,557,pele_0557
+expo,7/13/2023,pele,f,15,84,139,pele_0139
+expo,7/14/2023,pele,m,15.5,145,557,pele_0557
+expo,7/11/2023,pele,f,18,90,139,pele_0139
+expo,7/12/2023,pele,f,16.5,83,139,pele_0139
+expo,7/13/2023,pele,m,17,143,557,pele_0557
+expo,7/14/2023,pele,f,15,85,139,pele_0139
+fern,8/11/2023,pele,m,15.5,142,1544,pele_1544
+fern,8/12/2023,tast,m,120,220,1519,tast_1519
+fern,8/10/2023,pele,m,14.5,145,1544,pele_1544
+fern,8/9/2023,pele,f,23.5,149,1574,pele_1574
+fern,8/9/2023,pele,m,15.5,152,1544,pele_1544
+fern,8/10/2023,tast,f,114,230,1536,tast_1536
+fern,8/10/2023,pele,f,18.5,148,1574,pele_1574
+fern,8/11/2023,pele,f,19.5,150,1574,pele_1574
+fern,8/9/2023,pele,m,20,145,1228,pele_1228
+fern,8/10/2023,tast,f,93,240,1539,tast_1539
+fern,8/12/2023,tast,f,87.5,195,1516,tast_1516
+fern,8/10/2023,pele,m,17,141,1226,pele_1226
+fern,8/12/2023,pele,f,18,143,1765,pele_1765
+fern,8/9/2023,pele,m,17.5,131,1226,pele_1226
+fern,8/10/2023,pele,m,19.5,153,1229,pele_1229
+fern,8/11/2023,tast,f,87.5,205,1516,tast_1516
+fern,8/9/2023,pele,m,19.5,145,1229,pele_1229
+fern,8/10/2023,pele,m,16,155,1214,pele_1214
+fern,8/12/2023,pele,,,,vo,pele_vo
+fern,8/9/2023,pele,m,19,140,1214,pele_1214
+fern,8/11/2023,tast,f,105.5,241,1509,tast_1509
+fern,8/12/2023,pele,f,16,138,1753,pele_1753
+fern,8/10/2023,pele,m,17.5,144,1546,pele_1546
+fern,8/11/2023,pele,m,22,158,1214,pele_1214
+fern,8/11/2023,pele,m,18.5,150,1546,pele_1546
+fern,8/10/2023,pele,f,15,145,1525,pele_1525
+fern,8/11/2023,pele,f,14.5,140,1525,pele_1525
+fern,8/9/2023,pele,m,18,148,1546,pele_1546
+fern,8/11/2023,tast,,77.5,,1517,tast_1517
+fern,8/11/2023,pele,m,18,155,1505,pele_1505
+fern,8/12/2023,pele,m,17.5,139,1769,pele_1769
+fern,8/11/2023,pele,m,15,141,1511,pele_1511
+fern,8/12/2023,tast,m,75,230,1517,tast_1517
+fern,8/10/2023,pele,m,12.5,126,1207,pele_1207
+fern,8/10/2023,pele,f,9,108,1213,pele_1213
+fern,8/11/2023,pele,m,14,132,1207,pele_1207
+fern,8/12/2023,pele,m,13,137,1207,pele_1207
+fern,8/9/2023,pele,m,12,122,1207,pele_1207
+fern,8/10/2023,pele,m,18,127,1230,pele_1230
+fern,8/11/2023,pele,m,18,132,1230,pele_1230
+fern,8/12/2023,pele,m,17.5,141,1230,pele_1230
+fern,8/11/2023,pele,f,19.5,139,1208,pele_1208
+fern,8/12/2023,pele,m,7.5,96,1221,pele_1221
+fern,8/12/2023,pele,m,19,148,1244,pele_1244
+fern,8/9/2023,pele,m,19,150,1218,pele_1218
+fern,8/9/2023,pele,f,17.5,135,1707,pele_1707
+fern,8/9/2023,pele,f,19,150,1533,pele_1533
+fern,8/10/2023,pele,m,16,140,1237,pele_1237
+fern,8/11/2023,pele,m,20,153,1218,pele_1218
+fern,8/12/2023,pele,f,18.5,142,1707,pele_1707
+fern,8/12/2023,pele,m,16.5,144,1237,pele_1237
+fern,8/12/2023,pele,f,20.5,137,1533,pele_1533
+fern,8/10/2023,pele,m,17.5,142,1215,pele_1215
+fern,8/12/2023,pele,f,18,155,1243,pele_1243
+fern,8/10/2023,pele,f,17.5,145,1243,pele_1243
+fern,8/10/2023,pele,m,16,139,1210,pele_1210
+fern,8/11/2023,pele,f,13,134,1227,pele_1227
+fern,8/10/2023,pele,f,11.5,130,1227,pele_1227
+fern,8/12/2023,pele,f,14,151,1227,pele_1227
+fern,8/11/2023,pele,m,18.5,150,1244,pele_1244
+fern,8/12/2023,pele,f,18.5,147,1524,pele_1524
+fern,8/12/2023,pele,m,15,144,1521,pele_1521
+fern,8/12/2023,pele,m,15.5,145,1507,pele_1507
+fern,8/12/2023,pele,f,18.5,140,1225,pele_1225
+fern,8/11/2023,pele,f,17.5,140,1212,pele_1212
+fern,8/9/2023,pele,f,19,143,1212,pele_1212
+fern,8/12/2023,pele,m,16.5,139,1220,pele_1220
+fern,8/10/2023,pele,f,20.5,110,1224,pele_1224
+fern,8/11/2023,pele,m,17,146,1209,pele_1209
+fern,8/10/2023,pele,m,20,145,1209,pele_1209
+fern,8/11/2023,pele,f,10,120,1224,pele_1224
+fern,8/12/2023,pele,m,19,141,1209,pele_1209
+field station,5/10/2023,sihi,f,17,,651,sihi_0651
+field station,5/11/2023,sihi,m,116,242,677,sihi_0677
+field station,5/11/2023,sihi,f,16.5,137,651,sihi_0651
+field station,5/12/2023,sihi,f,21,133,439,sihi_0439
+field station,5/12/2023,sihi,m,18,140,401,sihi_0401
+field station,5/9/2023,mumu,f,24,,426,mumu_0426
+field station,5/10/2023,mumu,m,20.5,150,415,mumu_0415
+field station,5/11/2023,sihi,f,136,213,678,sihi_0678
+field station,5/11/2023,mumu,m,18,176,415,mumu_0415
+field station,5/12/2023,mumu,f,25,216,426,mumu_0426
+field station,5/9/2023,sihi,f,135,,678,sihi_0678
+field station,5/9/2023,mumu,f,18,153,425,mumu_0425
+field station,5/11/2023,sihi,m,126,239,736,sihi_0736
+field station,5/12/2023,sihi,f,131,220,678,sihi_0678
+field station,5/9/2023,mumu,m,20,,424,mumu_0424
+field station,5/10/2023,sihi,f,131,260,678,sihi_0678
+field station,5/10/2023,mumu,m,17,145,424,mumu_0424
+field station,5/12/2023,mumu,m,17,142,424,mumu_0424
+field station,5/12/2023,mumu,m,7,122,631,mumu_0631
+field station,5/10/2023,bird,,21,,,bird_0000
+field station,5/12/2023,sihi,m,125.5,260,375,sihi_0375
+field station,5/10/2023,mumu,f,7.5,,416,mumu_0416
+field station,5/12/2023,mumu,m,18.5,160,425,mumu_0425
+field station,5/10/2023,mumu,f,28,161,426,mumu_0426
+field station,5/10/2023,mumu,f,15,154,425,mumu_0425
+field station,5/12/2023,bird,,,,,bird_0000
+field station,5/12/2023,pele,m,16,150,750,pele_0750
+field station,5/9/2023,sihi,m,124,260,677,sihi_0677
+field station,5/10/2023,pele,m,21,155,748,pele_0748
+field station,5/12/2023,pele,m,21,145,748,pele_0748
+field station,5/9/2023,pele,m,21,148,750,pele_0750
+field station,5/10/2023,pele,m,19,148,750,pele_0750
+field station,5/12/2023,pele,m,19.5,145,721,pele_0721
+field station,5/10/2023,rano,f,140,395,674,rano_0674
+field station,5/10/2023,mumu,m,14,148,673,mumu_0673
+field station,5/12/2023,pele,m,18.5,144,435,pele_0435
+field station,5/10/2023,pele,NA,18,129,753,pele_0753
+field station,5/12/2023,pele,,22,,423,pele_0423
+field station,5/9/2023,pele,f,32,150,423,pele_0423
+field station,5/9/2023,pele,NA,16.5,138,753,pele_0753
+field station,5/11/2023,pele,f,24,162,423,pele_0423
+field station,5/10/2023,pele,NA,15,138,722,pele_0722
+field station,5/9/2023,blca,,,,vo,blca_vo
+field station,5/10/2023,pele,f,29.5,158,423,pele_0423
+field station,5/10/2023,pele,m,18.5,122,25,pele_0025
+field station,5/11/2023,pele,m,22,122,25,pele_0025
+field station,5/12/2023,pele,m,16,145,422,pele_0422
+field station,5/12/2023,pele,f,21.5,136,25,pele_0025
+field station,5/11/2023,pele,m,17.5,148,422,pele_0422
+field station,5/9/2023,pele,m,19.5,139,422,pele_0422
+field station,5/9/2023,tast,m,86,245,774,tast_0774
+field station,5/10/2023,pele,m,18,136,422,pele_0422
+field station,5/10/2023,pele,f,15.5,137,411,pele_0411
+field station,5/12/2023,pele,NA,14.5,130,722,pele_0722
+field station,5/11/2023,tast,,80.5,,774,tast_0774
+field station,5/12/2023,pele,f,17.5,159,723,pele_0723
+field station,5/10/2023,pele,m,25,155,720,pele_0720
+field station,5/10/2023,scca,,,,,scca_0000
+field station,5/12/2023,pele,f,17.5,125,411,pele_0411
+field station,5/10/2023,pele,f,16.5,155,723,pele_0723
+field station,5/11/2023,pele,f,16,142,723,pele_0723
+field station,5/10/2023,pele,m,18,148,721,pele_0721
+field station,5/10/2023,rano,m,126,390,24,rano_0024
+field station,5/10/2023,pele,f,15,146,727,pele_0727
+field station,5/11/2023,tast,m,111,250,?,tast_?
+field station,5/12/2023,tast,f,112,230,743,tast_0743
+field station,5/9/2023,pele,m,18.5,139,744,pele_0744
+field station,5/11/2023,pele,f,17,146,696,pele_0696
+field station,5/9/2023,pele,f,14.5,125,729,pele_0729
+field station,5/12/2023,tast,f,91,270,438,tast_0438
+field station,5/12/2023,pele,f,18.5,120,729,pele_0729
+field station,5/12/2023,pele,m,18,146,744,pele_0744
+field station,5/10/2023,pele,m,21,151,800,pele_0800
+field station,5/10/2023,pele,f,15,135,696,pele_0696
+field station,5/9/2023,pele,m,21.5,137,800,pele_0800
+field station,5/10/2023,blca,,,,vo,blca_vo
+field station,5/12/2023,rano,f,112,320,420,rano_0420
+field station,5/11/2023,tast,f,92,223,438,tast_0438
+field station,5/10/2023,pele,m,20,156,799,pele_0799
+field station,5/11/2023,pele,f,14.5,140,419,pele_0419
+field station,5/12/2023,bird,,,,,bird_0000
+field station,5/9/2023,rano,m,135.5,,24,rano_0024
+field station,5/9/2023,pele,f,15.5,124,419,pele_0419
+field station,5/10/2023,pele,f,14.5,130,419,pele_0419
+field station,5/11/2023,rano,m,196,440,630,rano_0630
+field station,5/12/2023,pele,m,19.5,155,799,pele_0799
+field station,5/12/2023,tast,f,95.5,203,407,tast_0407
+field station,5/10/2023,tast,f,106,260,407,tast_0407
+field station,5/9/2023,pele,m,21,134,799,pele_0799
+field station,5/11/2023,tast,f,105.5,255,407,tast_0407
+field station,5/12/2023,pele,f,18.5,147,783,pele_0783
+field station,5/9/2023,pele,m,19.5,123,751,pele_0751
+field station,5/10/2023,pele,f,25,146,737,pele_0737
+field station,5/11/2023,pele,m,22,170,751,pele_0751
+field station,5/11/2023,pele,m,10,DIT,421,pele_0421
+field station,5/12/2023,pele,f,20.5,143,791,pele_0791
+field station,5/9/2023,pele,m,16,,421,pele_0421
+field station,5/9/2023,pele,f,19,,783,pele_0783
+field station,5/10/2023,pele,f,24,164,783,pele_0783
+field station,5/11/2023,pele,f,21,154,783,pele_0783
+field station,5/12/2023,tast,,84,,,tast_0000
+field station,5/10/2023,pele,m,15.5,135,421,pele_0421
+field station,5/10/2023,tast,m,91,210,417,tast_0417
+field station,5/12/2023,pele,m,16.5,145,402,pele_0402
+field station,5/10/2023,pele,f,14,121,410,pele_0410
+field station,5/11/2023,tast,m,93.5,219,417,tast_0417
+field station,5/11/2023,pele,m,18.5,130,782,pele_0782
+field station,5/12/2023,tast,m,84,275,417,tast_0417
+field station,5/10/2023,pele,f,20.5,147,402,pele_0402
+field station,5/11/2023,pele,f,19.5,137,402,pele_0402
+field station,5/12/2023,tast,m,114,270,418,tast_0418
+field station,5/9/2023,pele,m,19,,782,pele_0782
+field station,5/9/2023,pele,,,,,pele_0000
+field station,5/10/2023,rano,m,152.5,409,719,rano_0719
+field station,5/10/2023,pele,m,18,135,782,pele_0782
+field station,5/12/2023,pele,m,15.5,116,782,pele_0782
+fraz,6/27/2023,pele,f,13,130,574,pele_0574
+fraz,6/28/2023,pele,m,13.5,,571,pele_0571
+fraz,6/30/2023,pele,m,13,126,571,pele_0571
+fraz,6/27/2023,pele,m,16.5,135,195,pele_0195
+fraz,6/27/2023,pele,m,14.5,115,571,pele_0571
+fraz,6/28/2023,pele,m,18.5,,195,pele_0195
+fraz,6/29/2023,pele,m,18,forgot,195,pele_0195
+fraz,6/30/2023,pele,m,17,130,195,pele_0195
+fraz,6/30/2023,pele,m,11.5,124,539,pele_0539
+fraz,6/29/2023,pele,m,9.5,116,539,pele_0539
+fraz,6/30/2023,mipi,m,22.5,120,143,mipi_0143
+fraz,6/27/2023,pele,f,17.5,133,179,pele_0179
+fraz,6/29/2023,pele,m,17,142,126,pele_0126
+fraz,6/29/2023,pele,m,13.5,127,127,pele_0127
+fraz,6/30/2023,pele,m,15,130,126,pele_0126
+fraz,6/30/2023,pele,m,12.5,121,127,pele_0127
+fraz,6/27/2023,pele,m,17.5,145,180,pele_0180
+fraz,6/27/2023,pele,f,6.5,135,569,pele_0569
+fraz,6/29/2023,pele,f,18.5,139,179,pele_0179
+fraz,6/28/2023,pele,f,21,,569,pele_0569
+fraz,6/30/2023,pele,f,26,141,569,pele_0569
+fraz,6/30/2023,pele,f,17,134,179,pele_0179
+fraz,6/29/2023,pele,m,20.5,147,150,pele_0150
+fraz,6/30/2023,pele,m,18,147,150,pele_0150
+fraz,6/27/2023,pele,f,18.5,155,568,pele_0568
+fraz,6/28/2023,pele,f,13.5,,568,pele_0568
+fraz,6/30/2023,pele,m,16.5,140,140,pele_0140
+fraz,6/27/2023,pele,f,27,141,200,pele_0200
+fraz,6/27/2023,pele,f,13,127,183,pele_0183
+fraz,6/28/2023,pele,m,17.5,,572,pele_0572
+fraz,6/28/2023,pele,f,14.5,,183,pele_0183
+fraz,6/29/2023,pele,f,24.5,164,200,pele_0200
+fraz,6/29/2023,pele,f,18.5,161,568,pele_0568
+fraz,6/30/2023,pele,m,17,129,572,pele_0572
+fraz,6/29/2023,pele,m,16.5,125,572,pele_0572
+fraz,6/29/2023,pele,m,13.5,122,559,pele_0559
+fraz,6/30/2023,pele,f,25,155,200,pele_0200
+fraz,6/27/2023,pele,m,18,125,572,pele_0572
+fraz,6/27/2023,mipi,,,,vo,mipi_vo
+fraz,6/28/2023,pele,m,8,,542,pele_0542
+fraz,6/29/2023,pele,m,16,127,530,pele_0530
+fraz,6/29/2023,pele,m,9.5,114,551,pele_0551
+fraz,6/30/2023,pele,f,22,136,552,pele_0552
+fraz,6/30/2023,pele,m,15.5,132,530,pele_0530
+fraz,6/27/2023,mipi,f,27,115,548,mipi_0548
+fraz,6/28/2023,mipi,m,24.5,111,186,mipi_0186
+fraz,6/30/2023,mipi,m,24.5,116,186,mipi_0186
+fraz,6/27/2023,pele,f,19,143,189,pele_0189
+fraz,6/28/2023,pele,f,19,136,189,pele_0189
+fraz,6/30/2023,pele,f,16,129,189,pele_0189
+fraz,6/30/2023,NA,,,,,NA_0000
+fraz,6/28/2023,bird,,,,,bird_0000
+fraz,6/30/2023,pele,m,13,135,193,pele_0193
+fraz,6/27/2023,pele,m,14,133,193,pele_0193
+fraz,6/28/2023,pele,m,17.5,146,545,pele_0545
+fraz,6/28/2023,pele,m,14,141,193,pele_0193
+fraz,6/29/2023,pele,m,13,144,193,pele_0193
+fraz,6/30/2023,pele,m,18,134,545,pele_0545
+fraz,6/28/2023,pele,m,14,125,182,pele_0182
+fraz,6/29/2023,pele,m,14.5,133,182,pele_0182
+fraz,6/30/2023,pele,m,15,131,182,pele_0182
+fraz,6/30/2023,mipi,f,33,100,125,mipi_0125
+fraz,6/28/2023,pele,m,14.5,,199,pele_0199
+fraz,6/30/2023,pele,m,19,128,199,pele_0199
+fraz,6/29/2023,scca,f,290,444,531,scca_0531
+fraz,6/30/2023,pele,m,18,136,645,pele_0645
+fraz,6/29/2023,mipi,f,16,86,128,mipi_0128
+fraz,6/30/2023,pele,f,16,126,124,pele_0124
+fraz,6/27/2023,pele,m,15.5,131,593,pele_0593
+fraz,6/27/2023,mipi,,22.5,,vo,mipi_vo
+fraz,6/28/2023,blca,f,15,,,blca_0000
+fraz,6/28/2023,blca,f,12,,vo,blca_vo
+fraz,6/30/2023,blca,f,14,101,,blca_0000
+fraz,6/30/2023,blca,m,18.5,108,,blca_0000
+fraz,6/29/2023,pele,m,15,136,593,pele_0593
+fraz,6/30/2023,mipi,m,22,109,123,mipi_0123
+fraz,6/29/2023,mipi,f,22.5,115,538,mipi_0538
+fraz,6/28/2023,tast,m,112,250,540,tast_0540
+fraz,6/29/2023,pele,m,17,150,553/191,pele_553/191
+fraz,6/27/2023,pele,m,18,138,191,pele_0191
+fraz,6/28/2023,pele,f,13.5,135,198,pele_0198
+fraz,6/27/2023,pele,m,17,137,545,pele_0545
+fraz,6/28/2023,pele,m,16,135,191,pele_0191
+fraz,6/30/2023,tast,m,120.5,260,540,tast_0540
+fraz,6/27/2023,pele,f,19,131,547,pele_0547
+fraz,6/29/2023,blca,f,16.5,110,,blca_0000
+fraz,6/28/2023,pele,m,16.5,132,358,pele_0358
+fraz,6/27/2023,pele,f,15.5,130,546,pele_0546
+fraz,6/28/2023,pele,f,13.5,125,546,pele_0546
+fraz,6/30/2023,pele,f,13.5,128,570,pele_0570
+fraz,6/27/2023,pele,f,17,123,570,pele_0570
+fraz,6/27/2023,tast,f,64,200,168,tast_0168
+fraz,6/28/2023,tast,m,98,210,566,tast_0566
+fraz,6/28/2023,tast,f,93.5,250,544,tast_0544
+fraz,6/30/2023,pele,f,18.5,134,529,pele_0529
+fraz,6/28/2023,pele,f,18,151,188,pele_0188
+fraz,6/28/2023,pele,f,17,135,570,pele_0570
+fraz,6/29/2023,tast,f,101,190,145,tast_0145
+fraz,6/27/2023,pele,m,20.5,140,543,pele_0543
+fraz,6/28/2023,pele,m,22.5,140,543,pele_0543
+fraz,6/30/2023,pele,m,21.5,151,543,pele_0543
+fraz,6/28/2023,pele,f,16,136,541,pele_0541
+fraz,6/29/2023,pele,f,15.5,134,541,pele_0541
+fraz,6/30/2023,pele,f,16,150,541,pele_0541
+gate,5/30/2023,pele,f,13.5,131,595,pele_0595
+gate,5/30/2023,ocnu,m,voucher,,395,ocnu_0395
+gate,5/31/2023,pele,m,14.5,131,389,pele_0389
+gate,5/30/2023,pele,m,12.5,131,594,pele_0594
+gate,5/31/2023,pele,m,14,144,594,pele_0594
+gate,6/1/2023,pele,m,15.5,136,594,pele_0594
+gate,6/1/2023,pele,f,18,142,576,pele_0576
+gate,6/2/2023,pele,f,17.5,141,576,pele_0576
+gate,5/31/2023,pele,m,12.5,138,386,pele_0386
+hb,6/23/2023,rehu,f,12.5,120,187,rehu_0187
+hb,6/22/2023,rehu,m,8,110,709,rehu_0709
+hb,6/23/2023,rehu,f,12,132,,rehu_0000
+hb,6/23/2023,sihi,m,97.5,212,178,sihi_0178
+hb,6/20/2023,sihi,m,183,250,507,sihi_0507
+hb,6/21/2023,sihi,f,50,215,516,sihi_0516
+hb,6/20/2023,sihi,f,133,200,516,sihi_0516
+hb,6/20/2023,sihi,m,84,210,515,sihi_0515
+hb,6/23/2023,sihi,m,133,225,590,sihi_0590
+hb,6/23/2023,rehu,f,15,129,524,rehu_0524
+hb,6/22/2023,rehu,f,13.5,128,524,rehu_0524
+hb,6/23/2023,rehu,f,8,110,527,rehu_0527
+hb,6/20/2023,rehu,f,9,na,na,rehu_na
+hb,6/22/2023,rehu,f,10,118,506,rehu_0506
+hb,6/21/2023,rehu,f,9.5,119,509,rehu_0509
+hb,6/22/2023,rehu,f,13,135,456,rehu_0456
+hb,6/23/2023,rehu,f,10.5,115,528,rehu_0528
+hb,6/23/2023,rehu,m,10,121,185,rehu_0185
+hb,6/22/2023,rehu,f,14,120,454,rehu_0454
+hb,6/22/2023,rehu,f,11,115,600,rehu_0600
+liz,7/26/2023,sihi,f,101.5,240,75,sihi_0075
+liz,7/28/2023,tast,m,114.5,223,1589,tast_1589
+liz,7/27/2023,sihi,m,118,225,1595,sihi_1595
+liz,7/28/2023,sihi,m,118,240,1595,sihi_1595
+liz,7/26/2023,bird,,,,,bird_0000
+liz,7/25/2023,sihi,f,94,220,1703,sihi_1703
+liz,7/28/2023,sihi,f,88,240,75,sihi_0075
+main,5/24/2023,pele,m,15,136,495,pele_0495
+main,5/26/2023,pele,f,13.5,117,486,pele_0486
+main,5/23/2023,pele,f,14,130,486,pele_0486
+main,5/26/2023,pele,m,19,133,495,pele_0495
+main,5/25/2023,pele,m,14,134,495,pele_0495
+main,5/26/2023,pele,m,14.5,131,331,pele_0331
+main,5/26/2023,pele,f,21.5,129,457,pele_0457
+main,5/25/2023,pele,m,14,125,331,pele_0331
+main,5/24/2023,pele,f,16.5,138,457,pele_0457
+main,5/24/2023,pele,m,16,140,455,pele_0455
+main,5/24/2023,pele,f,14.5,130,377,pele_0377
+main,5/25/2023,pele,m,14,144,455,pele_0455
+main,5/26/2023,pele,m,14,144,455,pele_0455
+main,5/25/2023,pele,m,21,140,354,pele_0354
+main,5/26/2023,pele,m,20.5,141,354,pele_0354
+main,5/25/2023,pele,f,17.5,141,482,pele_0482
+main,5/23/2023,pele,f,15.5,140,482,pele_0482
+main,5/24/2023,pele,m,20.5,154,354,pele_0354
+main,5/25/2023,pele,m,16,153,713,pele_0713
+main,5/23/2023,pele,f,20,142,305,pele_0305
+main,5/25/2023,pele,f,15,148,305,pele_0305
+main,5/25/2023,mipi,na,na,na,vo,mipi_vo
+main,5/26/2023,mipi,f,29.5,116,767,mipi_0767
+main,5/25/2023,na,na,11,na,vo,na_vo
+main,5/24/2023,sihi,f,113.5,230,452,sihi_0452
+main,5/24/2023,sihi,f,20.5,145,378,sihi_0378
+main,5/26/2023,sihi,m,28,145,712,sihi_0712
+main,5/26/2023,sihi,na,na,na,vo,sihi_vo
+main,5/24/2023,pele,f,19,140,334,pele_0334
+main,5/24/2023,pele,m,14.5,123,498,pele_0498
+main,5/23/2023,pele,m,18,140,312,pele_0312
+main,5/24/2023,pele,f,14.5,125,492,pele_0492
+main,5/25/2023,pele,f,11,128,492,pele_0492
+main,5/26/2023,pele,m,11.5,120,498,pele_0498
+main,5/23/2023,pele,f,16,125,491,pele_0491
+main,5/23/2023,pele,f,14,129,492,pele_0492
+main,5/24/2023,pele,m,15.5,132,307,pele_0307
+main,5/25/2023,pele,m,14,118,498,pele_0498
+main,5/26/2023,pele,f,13,133,492,pele_0492
+main,5/23/2023,pele,m,15,133,498,pele_0498
+main,5/26/2023,pele,na,na,na,312,pele_0312
+main,5/23/2023,pele,m,15,130,307,pele_0307
+main,5/24/2023,pele,f,13,125,470,pele_0470
+main,5/26/2023,pele,f,14.5,135,491,pele_0491
+main,5/24/2023,pele,f,16,145,491,pele_0491
+main,5/23/2023,pele,f,13,130,470,pele_0470
+main,5/25/2023,pele,m,14,131,307,pele_0307
+main,5/25/2023,pele,f,13.5,127,483,pele_0483
+main,5/26/2023,pele,f,15.5,140,483,pele_0483
+main,5/25/2023,pele,m,16.5,135,338,pele_0338
+main,5/24/2023,pele,f,14,137,483,pele_0483
+main,5/25/2023,pele,na,na,voucher ,360,pele_0360
+main,5/25/2023,pele,f,16.5,130,491,pele_0491
+main,5/24/2023,pele,m,9.5,105,379,pele_0379
+main,5/24/2023,pele,m,14,141,360,pele_0360
+main,5/24/2023,pele,f,17,132,352,pele_0352
+main,5/23/2023,pele,m,16.5,131,360,pele_0360
+main,5/25/2023,pele,f,17.5,134,352,pele_0352
+main,5/26/2023,pele,f,18.5,,352,pele_0352
+main,5/24/2023,pele,m,17.5,138,480,pele_0480
+main,5/26/2023,pele,m,11.5,125,397,pele_0397
+main,5/24/2023,pele,m,13,124,397,pele_0397
+main,5/24/2023,pele,f,18,135,466,pele_0466
+main,5/23/2023,pele,f,13,135,357,pele_0357
+main,5/24/2023,pele,m,15,139,453,pele_0453
+main,5/25/2023,pele,m,15,127,453,pele_0453
+main,5/25/2023,pele,f,13,123,357,pele_0357
+main,5/23/2023,pele,m,16,134,453,pele_0453
+main,5/26/2023,pele,f,14,133,357,pele_0357
+mars,5/20/2023,pele,m,20.5,152,481,pele_0481
+mars,5/17/2023,tast,m,121,220,440,tast_0440
+mars,5/18/2023,tast,m,119.5,220,440,tast_0440
+mars,5/19/2023,tast,m,109.5,220,440,tast_0440
+mars,5/17/2023,pele,m,18,134,432,pele_0432
+mars,5/18/2023,pele,m,18,140,432,pele_0432
+mars,5/18/2023,pele,f,22.5,145,412,pele_0412
+mars,5/20/2023,pele,f,20.5,138,412,pele_0412
+mars,5/20/2023,pele,m,22,156,405,pele_0405
+mars,5/17/2023,pele,f,21,143,412,pele_0412
+mars,5/17/2023,pele,m,22,150,405,pele_0405
+mars,5/19/2023,pele,m,24.5,155,405,pele_0405
+mars,5/17/2023,pele,m,22,160,406,pele_0406
+mars,5/20/2023,pele,m,14.5,149,592,pele_0592
+mars,5/17/2023,pele,m,17,146,592,pele_0592
+mars,5/17/2023,pele,f,28,121,472,pele_0472
+mars,5/17/2023,pele,f,21,132,473,pele_0473
+mars,5/18/2023,pele,f,18,144,473,pele_0473
+mars,5/19/2023,pele,f,16,130,473,pele_0473
+mars,5/18/2023,pele,m,18.5,130,321,pele_0321
+mars,5/20/2023,pele,f,16,135,473,pele_0473
+mars,5/17/2023,pele,f,16.5,145,409,pele_0409
+mars,5/18/2023,pele,f,16.5,144,409,pele_0409
+mars,5/19/2023,pele,m,18.5,150,446,pele_0446
+mars,5/18/2023,tast,f,114.5,260,326,tast_0326
+mars,5/19/2023,pele,f,16,135,313,pele_0313
+mars,5/20/2023,tast,f,121.5,270,326,tast_0326
+mars,5/19/2023,pele,NA,14,140,479,pele_0479
+mars,5/17/2023,pele,f,20,142,446,pele_0446
+mars,5/18/2023,pele,NA,14,130,479,pele_0479
+mars,5/19/2023,pele,m,10,114,695,pele_0695
+nance ,5/17/2023,pele,m,24.5,130,366,pele_0366
+nance ,5/18/2023,pele,m,14.5,134,366,pele_0366
+nance ,5/19/2023,pele,f,24.5,130,348,pele_0348
+nance ,5/19/2023,pele,m,17.5,149,703,pele_0703
+nance ,5/18/2023,pele,f,17,131,348,pele_0348
+nance ,5/18/2023,pele,m,19.5,150,703,pele_0703
+nance ,5/17/2023,pele,m,20,142,703,pele_0703
+nance ,5/17/2023,pele,f,18.5,137,348,pele_0348
+nance ,5/19/2023,pele,m,15,105,478,pele_0478
+nance ,5/17/2023,pele,f,18.5,121,704,pele_0704
+nance ,5/19/2023,pele,f,17.5,135,704,pele_0704
+nance ,5/17/2023,pele,,,,,pele_0000
+nance ,5/19/2023,pele,m,19.5,135,368,pele_0368
+nance ,5/18/2023,pele,m,18,130,349,pele_0349
+nance ,5/16/2023,pele,m,21.5,160,400,pele_0400
+nance ,5/17/2023,amma,,,,,amma_0000
+nance ,5/18/2023,pele,m,20,140,500,pele_0500
+nance ,5/19/2023,pele,f,20.5,130,347,pele_0347
+nance ,5/17/2023,pele,f,20.5,132,347,pele_0347
+nance ,5/19/2023,pele,f,21,134,488,pele_0488
+nance ,5/18/2023,pele,f,19,131,363,pele_0363
+nance ,5/16/2023,pele,m,15,125,371,pele_0371
+nance ,5/16/2023,pele,m,11.5,120,370,pele_0370
+nance ,5/16/2023,pele,m,15.5,139,408,pele_0408
+nance ,5/17/2023,pele,f,18,135,436,pele_0436
+nance ,5/16/2023,pele,f,14.5,137,442,pele_0442
+nance ,5/17/2023,pele,m,16.5,120,367,pele_0367
+nance ,5/18/2023,pele,f,15,123,442,pele_0442
+nance ,5/18/2023,pele,m,15,118,408,pele_0408
+nance ,5/19/2023,pele,m,16,130,550,pele_0550
+nance ,5/19/2023,pele,f,13.5,128,442,pele_0442
+nance ,5/16/2023,pele,m,17,131,550,pele_0550
+nance ,5/17/2023,pele,f,19,126,373,pele_0373
+nance ,5/17/2023,pele,m,16.5,125,550,pele_0550
+nance ,5/18/2023,pele,f,16,130,373,pele_0373
+nance ,5/19/2023,pele,m,16.5,90,324,pele_0324
+nance ,5/16/2023,pele,f,15.5,125,373,pele_0373
+nance ,5/16/2023,pele,f,13,121,372,pele_0372
+nance ,5/19/2023,pele,m,18.5,127,311,pele_0311
+nance ,5/19/2023,pele,f,15,125,373,pele_0373
+nance ,5/16/2023,pele,f,14,141,549,pele_0549
+nance ,5/17/2023,pele,f,14,122,372,pele_0372
+nance ,5/18/2023,pele,m,16.5,98,324,pele_0324
+nance ,5/18/2023,pele,f,14.5,122,372,pele_0372
+nance ,5/19/2023,pele,f,13.5,125,549,pele_0549
+nance ,5/19/2023,pele,f,13,137,372,pele_0372
+nance ,5/17/2023,pele,m,18.5,99,324,pele_0324
+nance ,5/19/2023,pele,f,19,134,445,pele_0445
+nance ,5/16/2023,pele,f,20,135,445,pele_0445
+nance ,5/16/2023,pele,m,18.5,95,324,pele_0324
+nance ,5/17/2023,pele,f,20,150,445,pele_0445
+nance ,5/17/2023,pele,m,16,123,591,pele_0591
+nance ,5/18/2023,pele,f,18.5,149,445,pele_0445
+nance ,5/19/2023,pele,m,11.5,121,364,pele_0364
+nance ,5/19/2023,pele,f,9.5,105,309,pele_0309
+nance ,5/16/2023,pele,f,17,140,403,pele_0403
+nance ,5/17/2023,pele,f,15,121,447,pele_0447
+nance ,5/18/2023,pele,m,12.5,116,364,pele_0364
+nance ,5/19/2023,pele,f,18,143,493,pele_0493
+nance ,5/16/2023,pele,f,15.5,133,447,pele_0447
+nance ,5/17/2023,pele,f,16,140,403,pele_0403
+nance ,5/18/2023,pele,m,14.5,120,447,pele_0447
+nance ,5/19/2023,pele,f,13,125,447,pele_0447
+nance ,5/17/2023,pele,f,21,125,369,pele_0369
+nance ,5/18/2023,pele,f,18.5,127,369,pele_0369
+nance ,5/19/2023,pele,f,18,134,369,pele_0369
+nance ,5/17/2023,pele,m,18.5,139,441,pele_0441
+nance ,5/18/2023,pele,m,18,135,441,pele_0441
+nance ,5/19/2023,pele,m,17.5,139,441,pele_0441
+nance ,5/17/2023,pele,m,13.5,112,429,pele_0429
+nance ,5/18/2023,pele,m,11.5,115,351,pele_0351
+nance ,5/19/2023,pele,m,17.5,136,485,pele_0485
+nance ,5/16/2023,pele,f,22.5,140,325,pele_0325
+nance ,5/16/2023,pele,f,16.5,110,350,pele_0350
+nance ,5/18/2023,pele,f,15,116,350,pele_0350
+nance ,5/19/2023,pele,f,17.5,125,499,pele_0499
+nance ,5/16/2023,pele,m,19,140,441,pele_0441
+nance ,5/16/2023,pele,m,11.5,121,429,pele_0429
+nance ,5/16/2023,pele,f,17.5,130,449,pele_0449
+nance ,5/17/2023,pele,f,15,135,414,pele_0414
+nance ,5/18/2023,pele,m,17.5,140,44,pele_0044
+nance ,5/18/2023,pele,f,17,130,437,pele_0437
+nance ,5/19/2023,pele,f,16.5,129,414,pele_0414
+nance ,5/19/2023,pele,m,15.5,130,444,pele_0444
+nance ,5/17/2023,pele,f,22,143,760,pele_0760
+nance ,5/17/2023,pele,m,22,141,604,pele_0604
+nance ,5/18/2023,pele,f,24,145,345,pele_0345
+nance ,5/18/2023,pele,m,18.5,136,604,pele_0604
+nance ,5/19/2023,pele,f,21.5,120,484,pele_0484
+nance ,5/19/2023,pele,m,10.5,152,345,pele_0345
+nance ,5/17/2023,tast,f,93.5,230,344,tast_0344
+nance ,5/18/2023,pele,f,20.5,121,404,pele_0404
+nance ,5/17/2023,pele,f,25,145,345,pele_0345
+nance ,5/17/2023,pele,m,14.5,133,606,pele_0606
+nance ,5/19/2023,pele,m,22.5,134,604,pele_0604
+nance ,5/19/2023,pele,f,11,120,634,pele_0634
+nance ,5/18/2023,pele,m,23,154,400/658,pele_400/658
+nance ,5/17/2023,pele,m,28,151,658,pele_0658
+nance ,5/17/2023,pele,f,11,118,634,pele_0634
+nance ,5/19/2023,pele,m,20.5,160,400/658,pele_400/658
+nance ,5/17/2023,pele,f,26,150,323,pele_0323
+nance ,5/18/2023,pele,f,21,160,323,pele_0323
+nance ,5/19/2023,pele,m,12.5,120,611,pele_0611
+nance ,5/17/2023,pele,m,14.5,110,322,pele_0322
+nance ,5/19/2023,pele,m,21.5,139,346,pele_0346
+nance ,5/19/2023,pele,f,20,162,323,pele_0323
+nance ,5/17/2023,pele,m,20,136,346,pele_0346
+nance ,5/18/2023,pele,m,19,144,346,pele_0346
+nance ,5/19/2023,pele,m,13,116,322,pele_0322
+nance ,5/17/2023,pele,m,12.5,120,611,pele_0611
+nance ,5/18/2023,tast,f,123.5,239,431,tast_0431
+nance ,5/17/2023,pele,m,13,137,733,pele_0733
+noon,7/21/2023,pele,m,23.5,154,1715,pele_1715
+noon,7/21/2023,pele,f,23.5,144,1720,pele_1720
+noon,7/18/2023,pele,m,19.5,142,1785,pele_1785
+noon,7/20/2023,pele,m,23.5,147,1741,pele_1741
+noon,7/18/2023,pele,f,20,155,1793,pele_1793
+noon,7/19/2023,pele,f,16.5,138,1735,pele_1735
+noon,7/20/2023,pele,f,16,136,1735,pele_1735
+noon,7/18/2023,pele,f,20,126,,pele_0000
+noon,7/19/2023,pele,m,18.5,134,1794,pele_1794
+noon,7/20/2023,pele,f,19.5,157,1749,pele_1749
+noon,7/20/2023,pele,m,18,148,1740,pele_1740
+noon,7/21/2023,pele,f,21,154,1749,pele_1749
+noon,7/18/2023,pele,m,18.5,150,1794,pele_1794
+noon,7/20/2023,pele,f,20,175,1736,pele_1736
+noon,7/21/2023,pele,m,25,147,1741,pele_1741
+noon,7/19/2023,pele,f,19,143,1748,pele_1748
+noon,7/20/2023,pele,m,18.5,139,1794,pele_1794
+noon,7/21/2023,pele,m,20.5,150,1701,pele_1701
+noon,7/21/2023,pele,m,18,152,1794,pele_1794
+noon,7/18/2023,pele,NA,18.5,150,1788,pele_1788
+noon,7/21/2023,pele,m,17,180,1785,pele_1785
+noon,7/20/2023,pele,NA,17,147,1788,pele_1788
+noon,7/18/2023,rano,m,31,240,1789,rano_1789
+noon,7/19/2023,rano,m,35.5,240,1789,rano_1789
+noon,7/21/2023,pele,f,18,136,1712,pele_1712
+noon,7/21/2023,pele,m,19,147,1719,pele_1719
+noon,7/21/2023,pele,f,15,136,1727,pele_1727
+noon,7/18/2023,pele,NA,19,133,1726,pele_1726
+noon,7/18/2023,pele,f,15,148,1727,pele_1727
+noon,7/19/2023,tast,m,112,265,1772,tast_1772
+noon,7/20/2023,glvo,f,75,250,1786,glvo_1786
+noon,7/21/2023,pele,f,20,154,1791,pele_1791
+noon,7/21/2023,pele,m,19,142,1790,pele_1790
+noon,7/19/2023,pele,f,18.5,125,1727,pele_1727
+noon,7/20/2023,pele,f,16,135,1727,pele_1727
+noon,7/20/2023,pele,f,21,149,1791,pele_1791
+noon,7/20/2023,pele,m,18.5,135,1790,pele_1790
+noon,7/18/2023,pele,m,21.5,121,1792,pele_1792
+noon,7/18/2023,pele,f,20,121,1791,pele_1791
+noon,7/18/2023,pele,m,16.5,150,1790,pele_1790
+noon,7/19/2023,pele,m,21,154,1792,pele_1792
+noon,7/20/2023,pele,m,20,160,1792,pele_1792
+noon,7/20/2023,pele,f,16,134,1739,pele_1739
+noon,7/21/2023,pele,f,9,132,1739,pele_1739
+noon,7/18/2023,pele,f,19,145,1720,pele_1720
+noon,7/19/2023,pele,NA,17,129,1726,pele_1726
+noon,7/20/2023,pele,NA,15,142,1726,pele_1726
+noon,7/19/2023,pele,m,22.5,165,1729,pele_1729
+noon,7/19/2023,pele,m,17,141,1728,pele_1728
+noon,7/20/2023,pele,m,19,135,1745,pele_1745
+noon,7/21/2023,pele,m,21.5,147,1728,pele_1728
+noon,7/20/2023,pele,m,21,151,1729,pele_1729
+noon,7/21/2023,glvo,m,66,210,1709,glvo_1709
+noon,7/18/2023,pele,m,32.5,154,1729,pele_1729
+noon,7/20/2023,tast,m,100.5,250,1772,tast_1772
+noon,7/20/2023,pele,f,11.5,134,1730,pele_1730
+noon,7/21/2023,pele,f,17.5,135,1711,pele_1711
+noon,7/18/2023,pele,f,16.5,145,1731,pele_1731
+noon,7/20/2023,pele,f,17,145,1731,pele_1731
+noon,7/21/2023,pele,m,18,149,1710,pele_1710
+noon,7/18/2023,pele,f,18,144,1730,pele_1730
+noon,7/20/2023,pele,m,17,147,1710,pele_1710
+noon,7/21/2023,tast,m,104,250,1772,tast_1772
+noon,7/19/2023,pele,NA,19,160,1738,pele_1738
+noon,7/20/2023,pele,f,19,166,1702,pele_1702
+noon,7/21/2023,pele,NA,18,165,1738,pele_1738
+noon,7/18/2023,pele,m,16,145,1773,pele_1773
+noon,7/21/2023,pele,f,17,158,1708,pele_1708
+noon,7/21/2023,pele,f,14.5,135,1774,pele_1774
+noon,7/18/2023,pele,f,15,137,1774,pele_1774
+noon,7/19/2023,pele,f,16,135,1787,pele_1787
+noon,7/20/2023,pele,f,15,133,1787,pele_1787
+noon,7/21/2023,pele,f,15.5,151,1787,pele_1787
+noon,7/20/2023,pele,f,15,150,1774,pele_1774
+noon,7/18/2023,pele,f,18,156,1775,pele_1775
+noon,7/19/2023,pele,m,19.5,134,1721,pele_1721
+noon,7/20/2023,pele,f,21.5,145,1775,pele_1775
+noon,7/21/2023,pele,m,18.5,155,1771,pele_1771
+noon,7/20/2023,pele,f,19.5,124,1732,pele_1732
+noon,7/19/2023,pele,f,15.5,134,1732,pele_1732
+noon,7/20/2023,tast,NA,87,250,1733,tast_1733
+noon,7/21/2023,pele,f,17.5,146,1721,pele_1721
+noon,7/21/2023,pele,f,14.5,144,1732,pele_1732
+noon,7/21/2023,pele,f,16,163,1775,pele_1775
+noon,7/18/2023,pele,f,15,134,1732,pele_1732
+noon,7/20/2023,pele,m,29.5,144,1771,pele_1771
+noon,7/18/2023,pele,m,21,159,1771,pele_1771
+noon,7/19/2023,pele,m,18.5,154,1771,pele_1771
+noon,7/18/2023,tast,NA,89,240,1733,tast_1733
+noon,7/20/2023,pele,f,21.1,166,1770,pele_1770
+noon,7/20/2023,pele,m,19.5,145,1704,pele_1704
+noon,7/21/2023,pele,m,20.5,151,1704,pele_1704
+noon,7/21/2023,pele,f,18.5,138,1714,pele_1714
+noon,7/20/2023,pele,f,18.5,146,1705,pele_1705
+noon,7/21/2023,pele,f,17.5,150,1705,pele_1705
+noon,7/21/2023,sihi,m,23,146,1734,sihi_1734
+noon,7/20/2023,pele,m,25,135,1785,pele_1785
+noon,7/21/2023,pele,m,23,136,1785,pele_1785
+noon,7/21/2023,sihi,f,20,146,1744,sihi_1744
+noon,7/18/2023,sihi,f,109,270,1784,sihi_1784
+noon,7/19/2023,sihi,f,93,260,1784,sihi_1784
+noon,7/20/2023,sihi,f,21,150,1744,sihi_1744
+noon,7/20/2023,sihi,f,78,180,1743,sihi_1743
+noon,7/21/2023,sihi,f,104,265,1784,sihi_1784
+noon,7/21/2023,rano,f,23.5,172,1800,rano_1800
+noon,7/19/2023,sihi,m,134.5,265,1747,sihi_1747
+noon,7/19/2023,sihi,m,106,209,1797,sihi_1797
+noon,7/20/2023,sihi,m,103,250,1722,sihi_1722
+noon,7/20/2023,sihi,f,79,240,1799,sihi_1799
+noon,7/21/2023,sihi,m,63.5,200,1706,sihi_1706
+noon,7/20/2023,sihi,m,131,270,1747,sihi_1747
+noon,7/21/2023,sihi,m,109,260,1782,sihi_1782
+noon,7/20/2023,sihi,m,152.5,260,1782,sihi_1782
+noon,7/21/2023,sihi,f,74,,,sihi_0000
+noon,7/18/2023,sihi,m,103.5,270,1782,sihi_1782
+noon,7/19/2023,sihi,f,81,230,1799,sihi_1799
+noon,7/20/2023,sihi,f,66,225,1737,sihi_1737
+noon,7/21/2023,sihi,m,94,265,1797,sihi_1797
+noon,7/21/2023,sihi,m,71,230,1724,sihi_1724
+noon,7/18/2023,sihi,m,94,250,1783,sihi_1783
+noon,7/20/2023,sihi,f,36,156,1798,sihi_1798
+noon,7/21/2023,sihi,m,94,260,1783,sihi_1783
+noon,7/18/2023,sihi,f,61,220,1799,sihi_1799
+noon,7/20/2023,sihi,m,20.5,141,1750,sihi_1750
+noon,7/21/2023,sihi,f,23,152,1798,sihi_1798
+noon,7/20/2023,sihi,f,23,139,1781,sihi_1781
+noon,7/21/2023,sihi,m,23.5,157,1796,sihi_1796
+noon,7/20/2023,pele,m,18,150,1795,pele_1795
+noon,7/21/2023,pele,m,21,146,1795,pele_1795
+noon,7/18/2023,sihi,f,20.5,143,1798,sihi_1798
+noon,7/18/2023,rano,f,18.5,180,1800,rano_1800
+noon,7/19/2023,sihi,f,128.5,275,1742,sihi_1742
+noon,7/19/2023,sihi,f,33,124,1744,sihi_1744
+noon,7/20/2023,sihi,m,33,146,1734,sihi_1734
+noon,7/21/2023,sihi,f,124,270,1742,sihi_1742
+noon,7/18/2023,sihi,m,82.5,260,1797,sihi_1797
+noon,7/18/2023,sihi,m,18.5,135,1796,sihi_1796
+noon,7/20/2023,sihi,f,127,280,1742,sihi_1742
+noon,7/19/2023,rano,f,20,170,1800,rano_1800
+noon,7/20/2023,sihi,m,95.5,270,1797,sihi_1797
+noon,7/20/2023,sihi,m,80.5,230,1724,sihi_1724
+pass,6/8/2023,pele,m,18.5,144,51,pele_0051
+pass,6/9/2023,pele,m,17,150,51,pele_0051
+pass,6/6/2023,pele,m,19,142,51,pele_0051
+pass,6/8/2023,pele,f,20,157,330,pele_0330
+pass,6/9/2023,pele,f,18.5,151,330,pele_0330
+pegg,8/1/2023,divi,m,194.5,370,1248,divi_1248
+pegg,8/4/2023,rano,,,,vo,rano_vo
+pegg,8/3/2023,ocnu,m,16.5,,1222,ocnu_1222
+pegg,8/1/2023,pele,f,19,87,1217,pele_1217
+pegg,8/2/2023,pele,f,18,101,1217,pele_1217
+pegg,8/3/2023,pele,f,17,92,1217,pele_1217
+pegg,8/1/2023,pele,m,21.5,145,,pele_0000
+pegg,8/2/2023,pele,m,20.5,146,1232,pele_1232
+pegg,8/3/2023,pele,m,19.5,149,1232,pele_1232
+pegg,8/3/2023,pele,m,18,150,1239,pele_1239
+pickle ,6/23/2023,pego,f,30.5,172,196,pego_0196
+pickle ,6/22/2023,pego,m,32.5,185,196,pego_0196
+pickle ,6/23/2023,sihi,f,30.5,186,669,sihi_0669
+pickle ,6/21/2023,pego,f,36,185,342,pego_0342
+pickle ,6/21/2023,rehu,f,10,124,520,rehu_0520
+pickle ,6/23/2023,pego,m,24,153,602,pego_0602
+pickle ,6/23/2023,pele,f,27.5,155,526,pele_0526
+pickle ,6/22/2023,pele,m,26,164,184,pele_0184
+pickle ,6/23/2023,pele,m,23,163,184,pele_0184
+pickle ,6/21/2023,pele,m,29,,176,pele_0176
+pickle ,6/22/2023,pego,m,28.5,182,160,pego_0160
+pickle ,6/23/2023,pego,m,28,171,160,pego_0160
+pickle ,6/23/2023,pele,f,23,165,381,pele_0381
+pickle ,6/23/2023,pele,m,24,150,385,pele_0385
+pickle ,6/22/2023,pele,m,24.5,167,385,pele_0385
+pickle ,6/21/2023,pele,m,22,,385,pele_0385
+pickle ,6/22/2023,pele,f,23.5,165,381,pele_0381
+pickle ,6/21/2023,pele,f,22,,381,pele_0381
+pickle ,6/21/2023,pego,m,29.5,,380,pego_0380
+pickle ,6/22/2023,pele,f,25,155,156,pele_0156
+pickle ,6/23/2023,pele,f,23.5,157,156,pele_0156
+pickle ,6/21/2023,pele,f,28,,156,pele_0156
+pickle ,6/23/2023,pego,m,29,173,380,pego_0380
+pickle ,6/23/2023,pego,m,26.5,175,192,pego_0192
+pickle ,6/22/2023,pele,f,21.8,159,181,pele_0181
+pickle ,6/20/2023,pele,m,22,161,154,pele_0154
+pickle ,6/21/2023,pele,m,22.5,,154,pele_0154
+pickle ,6/22/2023,pele,m,31.5,171,194,pele_0194
+pickle ,6/23/2023,pele,m,22,160,154,pele_0154
+pickle ,6/22/2023,sihi,f,114,230,359,sihi_0359
+pickle ,6/23/2023,sihi,m,140,235,197,sihi_0197
+pickle ,6/20/2023,sihi,f,113,240,240,sihi_0240
+pickle ,6/23/2023,sihi,f,83,202,190,sihi_0190
+pond,6/14/2023,pego,m,24.5,164,165,pego_0165
+pond,6/16/2023,pego,m,24.5,161,328,pego_0328
+pond,6/15/2023,pego,m,25.5,165,328,pego_0328
+pond,6/14/2023,blca,,7,,no tag,blca_no tag
+pond,6/15/2023,mipi,,26,,,mipi_0000
+pond,6/15/2023,mipi,,18,,,mipi_0000
+pond,6/13/2023,sihi,f,63,205,384,sihi_0384
+pond,6/16/2023,sihi,m,154,253,521,sihi_0521
+pond,6/16/2023,sihi,f,69,149,384,sihi_0384
+pond,6/14/2023,sihi,f,99,162,337,sihi_0337
+pond,6/15/2023,sihi,m,144.8,255,521,sihi_0521
+pond,6/15/2023,sihi,f,103,160,337,sihi_0337
+pond,6/15/2023,sihi,m,91.5,225,153,sihi_0153
+pond,6/16/2023,sihi,m,187,225,731,sihi_0731
+pond,6/14/2023,sihi,m,152,280,521,sihi_0521
+pond,6/14/2023,sihi,m,38,190,508,sihi_0508
+pond,6/15/2023,sihi,m,37,170,508,sihi_0508
+pond,6/16/2023,sihi,f,108,168,337,sihi_0337
+pond,6/14/2023,sihi,f,122,265,514,sihi_0514
+pond,6/15/2023,sihi,m,38,160,319,sihi_0319
+pond,6/13/2023,sihi,f,124,254,514,sihi_0514
+pond,6/16/2023,sihi,f,85.5,235,514,sihi_0514
+pond,6/14/2023,sihi,f,41,155,151,sihi_0151
+pond,6/13/2023,sihi,f,35,182,525,sihi_0525
+pond,6/14/2023,sihi,f,37.5,150,388,sihi_0388
+pond,6/15/2023,sihi,m,49,167,158,sihi_0158
+pond,6/14/2023,sihi,f,35.5,145,301,sihi_0301
+pond,6/15/2023,sihi,f,140,260,155,sihi_0155
+pond,6/15/2023,sihi,m,50.5,164,332,sihi_0332
+pond,6/14/2023,sihi,f,166.5,245,392,sihi_0392
+pond,6/15/2023,sihi,m,70,208,329,sihi_0329
+pond,6/15/2023,sihi,f,139.5,255,387,sihi_0387
+pond,6/16/2023,sihi,f,122.5,265,387,sihi_0387
+pond,6/14/2023,sihi,m,72,210,518,sihi_0518
+pond,6/15/2023,sihi,f,157.5,170,159,sihi_0159
+pond,6/13/2023,sihi,f,51,210,523,sihi_0523
+pond,6/15/2023,sihi,m,74.5,200,518,sihi_0518
+pond,6/16/2023,sihi,f,22,125,169,sihi_0169
+pond,6/15/2023,sihi,m,84.3,195,356,sihi_0356
+pond,6/16/2023,sihi,m,150,270,316,sihi_0316
+pond,6/14/2023,sihi,f,22,160,505,sihi_0505
+pond,6/15/2023,sihi,f,78.6,195,171,sihi_0171
+pond,6/16/2023,sihi,f,151,230,512,sihi_0512
+pond,6/14/2023,sihi,m,162.5,275,316,sihi_0316
+pond,6/14/2023,sihi,f,161.5,250,512,sihi_0512
+pond,6/15/2023,sihi,m,104.5,260,316,sihi_0316
+pond,6/16/2023,sihi,f,58,195,171,sihi_0171
+pond,6/15/2023,sihi,f,161.1,225,512,sihi_0512
+pond,6/13/2023,pego,f,26,150,517,pego_0517
+pond,6/14/2023,pego,f,24,154,517,pego_0517
+pond,6/15/2023,pego,f,33,181,314,pego_0314
+pond,6/16/2023,pego,f,32,175,314,pego_0314
+pond,6/16/2023,pele,f,18,149,717,pele_0717
+pond,6/16/2023,pele,f,22,151,517,pele_0517
+pond,6/15/2023,pele,f,17.5,140,164,pele_0164
+pond,6/15/2023,NA,,,,,NA_0000
+pond,6/16/2023,pele,f,5,128,164,pele_0164
+pond,6/14/2023,pego,m,28.5,172,503,pego_0503
+pond,6/15/2023,NA,,,,,NA_0000
+pond,6/16/2023,pele,,26,158,605,pele_0605
+rags,5/25/2023,pele,f,21,154,465,pele_0465
+rags,5/25/2023,pele,f,19,130,461,pele_0461
+rags,5/26/2023,pele,f,17,142,394,pele_0394
+rags,5/25/2023,pele,m,12,124,467,pele_0467
+rags,5/25/2023,pele,m,2,124,467,pele_0467
+rags,5/24/2023,pele,f,20,147,462,pele_0462
+rags,5/23/2023,pele,f,13.5,130,468,pele_0468
+rags,5/26/2023,pele,m,13.5,135,581,pele_0581
+rags,5/26/2023,pele,f,16.5,147,461,pele_0461
+rags,5/25/2023,pele,f,21,154,465,pele_0465
+rags,5/25/2023,pele,f,19,130,461,pele_0461
+rags,5/24/2023,pele,m,18,145,308,pele_0308
+rags,5/23/2023,pele,m,21,142,308,pele_0308
+rags,5/25/2023,pele,m,20,142,308,pele_0308
+rags,5/25/2023,pele,f,15,143,464,pele_0464
+rags,5/23/2023,pele,f,19,135,464,pele_0464
+rags,5/24/2023,pele,f,18,135,464,pele_0464
+rags,5/24/2023,pele,f,14,130,327,pele_0327
+rags,5/25/2023,pele,f,14,135,327,pele_0327
+rags,5/25/2023,pele,m,13,128,460,pele_0460
+rags,5/24/2023,pele,f,13,123,469,pele_0469
+rags,5/26/2023,pele,f,13,126,469,pele_0469
+rags,5/25/2023,pele,m,12,126,471,pele_0471
+rags,5/26/2023,pele,m,12.5,120,583,pele_0583
+rags,5/23/2023,pele,f,13,128,458,pele_0458
+rags,5/25/2023,pele,f,15,133,458,pele_0458
+rags,5/23/2023,pele,f,18.5,127,,pele_0000
+rags,5/24/2023,pele,f,16,138,489,pele_0489
+rags,5/25/2023,pele,m,22,162,463,pele_0463
+rags,5/26/2023,pele,m,20.5,155,463,pele_0463
+rags,5/23/2023,pele,f,20,137,448,pele_0448
+rags,5/25/2023,pele,f,15.5,140,448,pele_0448
+rags,5/24/2023,tast,f,138,260,335,tast_0335
+rags,5/24/2023,glvo,f,48,na,vo,glvo_vo
+rags,5/26/2023,tast,f,120,265,335,tast_0335
+rags,5/23/2023,divi,f,153,340,459,divi_0459
+rags,5/26/2023,tast,,135,250,336,tast_0336
+rags,5/24/2023,tast,m,135,265,336,tast_0336
+rags,5/25/2023,pele,f,17,125,na,pele_na
+rags,5/26/2023,scca,m,432,475,vo,scca_vo
+rags,5/25/2023,tast,m,120,285,336,tast_0336
+rot,8/17/2023,pele,f,18,144,1780,pele_1780
+rot,8/16/2023,pele,m,23.5,160,1515,pele_1515
+rot,8/18/2023,pele,m,22,149,1515,pele_1515
+rot,8/18/2023,pele,m,23.5,143,1755,pele_1755
+rot,8/16/2023,pele,m,20,155,1503,pele_1503
+rot,8/17/2023,pele,f,22,157,1584,pele_1584
+rot,8/19/2023,pele,f,18.5,154,1584,pele_1584
+rot,8/18/2023,pele,f,21,148,1584,pele_1584
+rot,8/17/2023,blca,m,12.5,105,,blca_0000
+rot,8/18/2023,pele,m,24.5,156,1514,pele_1514
+rot,8/19/2023,pele,m,18,137,1760,pele_1760
+rot,8/19/2023,pele,m,22,165,1542,pele_1542
+rot,8/16/2023,pele,m,27,169,1542,pele_1542
+rot,8/18/2023,pele,m,21.5,165,1542,pele_1542
+rot,8/18/2023,pele,m,20,153,1503,pele_1503
+rot,8/16/2023,pele,m,23,160,1518,pele_1518
+rot,8/17/2023,pele,m,22,154,1542,pele_1542
+rot,8/16/2023,pele,f,22,161,1584,pele_1584
+rot,8/17/2023,pele,m,26,166,1761,pele_1761
+terr,8/18/2023,tast,f,108,215,1510,tast_1510
+terr,8/16/2023,rano,m,128,370,1768,rano_1768
+terr,8/16/2023,pele,m,22,160,1762,pele_1762
+terr,8/15/2023,pele,m,19.5,150,1762,pele_1762
+terr,8/16/2023,pele,m,27,165,1767,pele_1767
+terr,8/17/2023,pele,m,20,150,1762,pele_1762
+terr,8/18/2023,pele,m,25.5,160,1767,pele_1767
+zion,8/2/2023,pele,f,12.5,126,1236,pele_1236
+zion,8/1/2023,pele,m,22.5,160,1245,pele_1245
+zion,8/2/2023,pele,m,22.5,156,1245,pele_1245
+zion,8/2/2023,pele,m,13,135,1577,pele_1577
+zion,8/3/2023,pele,m,23,157,1245,pele_1245
+zion,8/4/2023,pele,m,15,138,1577,pele_1577
+zion,8/3/2023,pele,m,15,144,1577,pele_1577
+zion,8/4/2023,pele,f,19.5,148,1593,pele_1593
+zion,8/2/2023,pele,m,17,133,1532,pele_1532
+zion,8/4/2023,pele,m,17.5,139,1532,pele_1532
+zion,8/3/2023,pele,m,16.5,136,1223?,pele_1223?
+zion,8/3/2023,pele,f,10.5,115,1543,pele_1543
+zion,8/4/2023,pele,f,24,146,1594,pele_1594
+zion,8/2/2023,pele,m,22.5,130,1223,pele_1223
+zion,8/3/2023,pele,f,16.5,157,1537,pele_1537
+zion,8/1/2023,pele,m,18,135,1223,pele_1223
+zion,8/1/2023,pele,f,18.5,156,1537,pele_1537
+zion,8/4/2023,caca,,,,,caca_0000
