@@ -225,7 +225,7 @@ leg.names <- c(
   expression(italic(Tamias~striatus))
 )
 
-fig.name <- "fig_02_mass_len.jpeg"
+fig.name <- "fig-02-mass-len.jpeg"
 
 mat <- matrix(c(1, 1,
                 2, 3),
@@ -414,3 +414,4 @@ title(xlab="Site type", line=3.5)
 title(main="d", font.main=2, adj=main.adj)
 dev.off()
 
+# end script!
