@@ -231,15 +231,22 @@ mat <- matrix(c(1, 1,
                 2, 3),
               nrow = 2, byrow = TRUE)
 
+jpeg(fig.name, width=12, height=12, units="in", res=500)
 layout(mat,
        widths = c(1, 1),
-       heights = c(2, 1))
-par(mfrow=c(1,1), mar=c(7.1, 7.1, 1.1, 1.1), bty="n",
-    lend=1, las=1, cex.axis=2, cex.lab=2)
+       heights = c(1.1,0.9))
+par(mar=c(7.1, 7.1, 1.1, 1.1), bty="n", 
+    lend=1, las=1, cex.axis=2.1, cex.lab=2.1)
 plot(dat$len.mn, dat$mass.mn, 
-     xlab="", ylab="",
+     xlab="", ylab="", xaxt="n", yaxt="n",
      xlim=c(80, 500), ylim=c(5, 500),
      log="xy", type="n", cex=1.6)
+par(mgp=c(3, 1.5, 0))
+axis(side=1, at=c(80, 1:5*100))
+axis(side=1, at=c(80, 100), labels=c("80", NA), tcl=-0.4)
+par(mgp=c(3, 1, 0))
+axis(side=2, at=c(5, 10, 25, 50, 100, 200, 500))
+title(main="A", font.main=2, cex.main=5, adj=0.02, line=-3)
 title(ylab="Body mass (g)", line=4.5)
 title(xlab="Total length (mm)", line=4.5)
 for(i in 1:nspp){
@@ -257,14 +264,20 @@ for(i in 1:nspp){
   points(px, mn, type="l", lwd=4, col=cols.a[uspp[i]])
 }
 points(dat$len.mn, dat$mass.mn, pch=21,
-       bg="white", col=dat$color, lwd=2, cex=0.8)
+       bg="white", col=dat$color, lwd=2, cex=1.1)
 legend("bottomright", legend=leg.names, col=cols.a, bty="n", 
-       lwd=4, cex=0.9)
+       lwd=4, cex=1.5)
 ## pele panel
 plot(dat.pl$len.mn, dat.pl$mass.mn, 
-     xlab="", ylab="",
-     xlim=c(80, 176), ylim=c(5, 35),
-     log="xy", type="n", cex=1.6)
+     xlab="", ylab="", xaxt="n", yaxt="n",
+     xlim=c(80, 180), ylim=c(5, 40),
+     log="xy", type="n")
+title(main="B", font.main=2, cex.main=5, adj=0.02, line=-3)
+par(mgp=c(3,1.5, 0))
+axis(side=1, at=seq(80, 180, by=20))
+axis(side=1, at=c(160, 180), labels=c("160", "180"))
+par(mgp=c(3, 1.5, 0))
+axis(side=2, at=c(5, 10, 20, 30, 40))
 title(ylab="Body mass (g)", line=4.5)
 title(xlab="Total length (mm)", line=4.5)
 flag1 <- which(prx.pele$urb == "rural")
@@ -288,10 +301,42 @@ polygon(x=c(prx.pele$loglen[flag3],
 points(prx.pele$loglen[flag1], prx.pele$fit[flag1], type="l", lwd=4, col=urbcols1[1])
 points(prx.pele$loglen[flag2], prx.pele$fit[flag2], type="l", lwd=4, col=urbcols1[2])
 points(prx.pele$loglen[flag3], prx.pele$fit[flag3], type="l", lwd=4, col=urbcols1[3])
-points(dat.pl$len.mn, dat.pl$mass.mn, pch=21, cex=1,
+points(dat.pl$len.mn, dat.pl$mass.mn, pch=21, cex=1.1,
        bg="white", col=dat.pl$color, lwd=2)
-legend("topleft", legend=c("Rural", "Suburban", "Urban"),
-       cex=1.5, pch=21, pt.bg="white", pt.lwd=3,
+legend("bottomright", legend=c("Rural", "Suburban", "Urban"),
+       cex=1.7, pch=21, pt.bg="white", pt.lwd=3,
        col=urbcols1, bty="n")
 # sihi panel
+plot(dat.sh$len.mn, dat.sh$mass.mn, 
+     xlab="", ylab="", xaxt="n", yaxt="n",
+     xlim=c(100, 300), ylim=c(10, 200),
+     log="xy", type="n", cex=1.6)
+par(mgp=c(3,1.5,0))
+axis(side=1, at=seq(100, 300, by=50))
+axis(side=1, at=c(250, 300), labels=c(NA, "300"))
+par(mgp=c(3,1,0))
+axis(side=2, at=c(10, 25, 50, 100, 200))
+title(main="C", font.main=2, cex.main=5, adj=0.02, line=-3)
+title(ylab="Body mass (g)", line=4.5)
+title(xlab="Total length (mm)", line=4.5)
+flag1 <- which(prx.sihi$urb == "rural")
+flag2 <- which(prx.sihi$urb == "suburban")
+polygon(x=c(prx.sihi$loglen[flag1],
+            rev(prx.sihi$loglen[flag1])),
+        y=c(prx.sihi$lwr[flag1],
+            rev(prx.sihi$upr[flag1])),
+        border=NA, col=urbcols2[1])
+polygon(x=c(prx.sihi$loglen[flag2],
+            rev(prx.sihi$loglen[flag2])),
+        y=c(prx.sihi$lwr[flag2],
+            rev(prx.sihi$upr[flag2])),
+        border=NA, col=urbcols2[2])
 
+points(prx.sihi$loglen[flag1], prx.sihi$fit[flag1], type="l", lwd=4, col=urbcols1[1])
+points(prx.sihi$loglen[flag2], prx.sihi$fit[flag2], type="l", lwd=4, col=urbcols1[2])
+points(dat.sh$len.mn, dat.sh$mass.mn, pch=21, cex=1,
+       bg="white", col=dat.sh$color, lwd=2)
+legend("bottomright", legend=c("Rural", "Suburban"),
+       cex=1.7, pch=21, pt.bg="white", pt.lwd=3,
+       col=urbcols1[1:2], bty="n")
+dev.off()
