@@ -8,4 +8,4 @@ The second analysis uses script **ms-analysis-02-bloodparams.r**. This analysis 
 
 The original thesis is [found here](https://digitalcommons.kennesaw.edu/masterstheses/17/). The thesis contains additional details of data collection, preliminary analyses, and additional analyses that we did not include in the manuscript in order to save space and keep the manuscript focused.
 
-If you have questions or feedback please contact the PI, Dr. Nick Green of Kennesaw State University by email at ngreen62 [at] kennesaw [dot] edu. You can check out the [lab's website here](https://facultyweb.kennesaw.edu/ngreen62/) and follow Dr. Green on [Bluesky](https://bsky.app/profile/greenquanteco.bsky.social)(@greenquanteco.bsky.social) to get the latest on QuantEco lab activities.
+If you have questions or feedback please contact the PI, Dr. Nick Green of Kennesaw State University by email at ngreen62 [at] kennesaw [dot] edu. You can check out the [lab's website here](https://facultyweb.kennesaw.edu/ngreen62/) and follow Dr. Green on [Bluesky](https://bsky.app/profile/greenquanteco.bsky.social) (@greenquanteco.bsky.social) to get the latest on QuantEco lab activities.
