@@ -246,7 +246,7 @@ axis(side=1, at=c(80, 1:5*100))
 axis(side=1, at=c(80, 100), labels=c("80", NA), tcl=-0.4)
 par(mgp=c(3, 1, 0))
 axis(side=2, at=c(5, 10, 25, 50, 100, 200, 500))
-title(main="A", font.main=2, cex.main=5, adj=0.02, line=-3)
+title(main="a", font.main=2, cex.main=5, adj=0.02, line=-3)
 title(ylab="Body mass (g)", line=4.5)
 title(xlab="Total length (mm)", line=4.5)
 for(i in 1:nspp){
@@ -272,7 +272,7 @@ plot(dat.pl$len.mn, dat.pl$mass.mn,
      xlab="", ylab="", xaxt="n", yaxt="n",
      xlim=c(80, 180), ylim=c(5, 40),
      log="xy", type="n")
-title(main="B", font.main=2, cex.main=5, adj=0.02, line=-3)
+title(main="b", font.main=2, cex.main=5, adj=0.02, line=-3)
 par(mgp=c(3,1.5, 0))
 axis(side=1, at=seq(80, 180, by=20))
 axis(side=1, at=c(160, 180), labels=c("160", "180"))
@@ -316,7 +316,7 @@ axis(side=1, at=seq(100, 300, by=50))
 axis(side=1, at=c(250, 300), labels=c(NA, "300"))
 par(mgp=c(3,1,0))
 axis(side=2, at=c(10, 25, 50, 100, 200))
-title(main="C", font.main=2, cex.main=5, adj=0.02, line=-3)
+title(main="c", font.main=2, cex.main=5, adj=0.02, line=-3)
 title(ylab="Body mass (g)", line=4.5)
 title(xlab="Total length (mm)", line=4.5)
 flag1 <- which(prx.sihi$urb == "rural")
@@ -340,3 +340,77 @@ legend("bottomright", legend=c("Rural", "Suburban"),
        cex=1.7, pch=21, pt.bg="white", pt.lwd=3,
        col=urbcols1[1:2], bty="n")
 dev.off()
+
+# analysis 2: length vs. urbanization
+
+# all species
+mod10 <- lm(loglen~urb, data=dat)
+anova(mod10)
+summary(mod10)
+TukeyHSD(aov(loglen~urb, data=dat))
+
+# pele
+mod11 <- lm(loglen~urb, data=dat.pl)
+anova(mod11)
+summary(mod11)
+TukeyHSD(aov(loglen~urb, data=dat.pl))
+
+# sihi
+mod12 <- lm(loglen~urb, data=dat.sh)
+anova(mod12)
+summary(mod12)
+
+# tast
+mod13 <- lm(loglen~urb, data=dat.ta)
+anova(mod13)
+summary(mod13)
+
+main.adj <- 0.02
+
+fig.name <- "fig-03-length-urb.jpg"
+jpeg(fig.name, width=12, height=10, units="in", res=500)
+par(mfrow=c(2,2),
+    mar=c(7.1, 7.1, 1.1, 1.1), bty="n", 
+    lend=1, las=1, cex.axis=2.1, cex.lab=2.1,
+    xpd=NA, oma=c(0, 0, 1.1, 0),
+    cex.main=5)
+boxplot(len.mn~urb, data=dat, log="y",
+        ylab="", xlab="",
+        xaxt="n", ylim=c(80, 500), yaxt="n")
+axis(side=1, at=1:3, labels=c("Rural", "Suburban", "Urban"))
+title(ylab="Total length (mm)", line=5)
+title(xlab="Site type", line=3.5)
+axis(side=2, at=c(80, 1:5*100))
+title(main="a", font.main=2, adj=main.adj)
+text(1:3, c(364, 571, 555), c("a", "a", "b"), font=2, cex=2)
+
+boxplot(len.mn~urb, data=dat.pl, log="y",
+        ylab="", xlab="",
+        xaxt="n", ylim=c(80, 180))
+text(1:3, c(186, 188, 181), c("a", "b", "ab"), font=2, cex=2)
+axis(side=1, at=1:3, labels=c("Rural", "Suburban", "Urban"))
+title(ylab="Total length (mm)", line=5)
+title(xlab="Site type", line=3.5)
+axis(side=2, at=seq(80, 180, by=20))
+title(main="b", font.main=2, adj=main.adj)
+
+
+boxplot(len.mn~urb, data=dat.sh, log="y",
+        ylab="", xlab="",
+        xaxt="n", ylim=c(100,300))
+axis(side=1, at=1:3, labels=c("Rural", "Suburban", "Urban"))
+title(ylab="Total length (mm)", line=5)
+title(xlab="Site type", line=3.5)
+axis(side=2, at=seq(100, 300, by=50))
+title(main="c", font.main=2, adj=main.adj)
+
+boxplot(len.mn~urb, data=dat.ta, log="y",
+        ylab="", xlab="",
+        xaxt="n", ylim=c(180,300))
+text(2:3, c(281, 264), c("a", "b"), font=2, cex=2)
+axis(side=1, at=1:3, labels=c("Rural", "Suburban", "Urban"))
+title(ylab="Total length (mm)", line=5)
+title(xlab="Site type", line=3.5)
+title(main="d", font.main=2, adj=main.adj)
+dev.off()
+
