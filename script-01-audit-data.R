@@ -257,6 +257,9 @@ table(d$species[!duplicated(d$uid)])
 # blca glvo mipi mumu pego pele rano rehu sihi tast 
 # 11    3   21    7   15  413    9   14   71   31 
 
+# rename field station to field
+d$site[d$site=="field station"] <- "field"
+
 # write out revised individual dataset
 write.csv(d, "data-individuals-revised.csv", row.names=FALSE)
 
