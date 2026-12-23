@@ -9,6 +9,11 @@ d <- dx
 # Assign permanent record-level identifiers
 d$rec_id <- seq_len(nrow(d))
 
+#------------------------------------------------
+# standardize categorical variables and 
+# convert measurements to numeric
+#------------------------------------------------
+
 # Inspect categorical variables
 table(d$site, useNA="always")
 table(d$species, useNA="always")
@@ -37,6 +42,11 @@ unique(d$length[is.na(suppressWarnings(as.numeric(d$length)))])
 d$mass <- as.numeric(d$mass)
 d$length <- as.numeric(d$length)
 
+
+#------------------------------------------------
+# remove exact duplicate records
+#------------------------------------------------
+
 # Identify exact duplicates, ignoring record identifier
 dup <- duplicated(d[, names(d) != "rec_id"])
 
@@ -52,21 +62,10 @@ sum(duplicated(d[, names(d) != "rec_id"]))
 # Verify record identifier uniqueness
 anyDuplicated(d$rec_id)
 
-# each individual can only occur at one site
-# reviewer flagged "pele_0000" as occuring at 6 sites
-# this probably means that "pele_0000" was used as
-# a placeholder for an uncertain tag
 
-# Number of sites associated with each individual ID
-nsite <- tapply(d$site, d$u_ind,
-                function(x) length(unique(x)))
-
-table(nsite)
-nsite[nsite > 1]
-
-# Inspect records with IDs occurring at multiple sites
-check.ids <- d[d$u_ind %in% names(nsite[nsite > 1]), ]
-check.ids[order(check.ids$u_ind),]
+#------------------------------------------------
+# resolve untagged animals and vouchers
+#------------------------------------------------
 
 # Identify vouchers and untagged animals
 is.vo <- grepl("vo$", d$u_ind, ignore.case=TRUE)
@@ -119,6 +118,22 @@ d[d$rec_id %in% exclude.ids, ]
 # Remove records
 d <- d[!d$rec_id %in% exclude.ids, ]
 
+
+#------------------------------------------------
+# create uid, which replaces u_ind
+#------------------------------------------------
+
+# Number of sites associated with each individual ID
+nsite <- tapply(d$site, d$u_ind,
+                function(x) length(unique(x)))
+
+table(nsite)
+nsite[nsite > 1]
+
+# Inspect records with IDs occurring at multiple sites
+check.ids <- d[d$u_ind %in% names(nsite[nsite > 1]), ]
+check.ids[order(check.ids$u_ind),]
+
 # create a corrected individual identifier, uid,
 # while preserving the original u_ind.
 # Identify remaining vouchers and untagged animals
@@ -139,6 +154,11 @@ d$uid[ii] <- paste0(d$species[ii], "_u",
 # Inspect corrected identifiers
 d[ii, ]
 
+
+#-----------------------------------------------------
+# verify consistency of site and species within uid
+#-----------------------------------------------------
+
 # verify the correction
 # Number of synthetic identifiers (expected: 29)
 length(ii)
@@ -154,6 +174,60 @@ table(nsite)
 nsite[nsite > 1]
 
 table(tapply(d$species, d$uid, function(x){length(unique(x))}))
+
+
+#-----------------------------------------------------
+# identify and resolve same-day conflicts
+#-----------------------------------------------------
+
+# Identify multiple records of the same individual on the same date
+capture.key <- d[, c("uid", "date")]
+
+dup <- duplicated(capture.key) |
+  duplicated(capture.key, fromLast=TRUE)
+
+# Inspect all conflicting records
+check.dup <- d[dup, ]
+check.dup <- check.dup[order(check.dup$uid,
+                             check.dup$date), ]
+check.dup
+
+# Resolve conflicting duplicate capture records
+# Corrections based on inspection of original spreadsheet:
+# 19: duplicate of rec_id 17 with incorrect capture date
+# 1059: erroneous duplicate of rec_id 1058 (incorrect mass)
+# 6: redundant capture record without morphometric measurements
+
+exclude.ids <- c(19, 1059, 6)
+d <- d[!d$rec_id %in% exclude.ids, ]
+
+# Record 826 inferred to be a different individual based on
+# capture location and morphometric measurements
+d$uid[d$rec_id == 826] <- "pele_u0826"
+
+# Verify corrected records
+d[d$u_ind %in% c("pele_0362", "pele_0467",
+                 "pele_0589", "pele_1785"), ]
+
+
+# Verify no individual was recorded twice on the same date
+stopifnot(
+  anyDuplicated(d[, c("uid", "date")]) == 0
+)
+
+#-----------------------------------------------------
+# verify each individual has <=4 capture records
+#-----------------------------------------------------
+
+# Verify no individual has more than four capture records
+ncapt <- table(d$uid)
+table(ncapt)
+
+stopifnot(all(ncapt <= 4))
+
+#------------------------------------------------
+# resolve contradictory sex assignments
+#------------------------------------------------
 
 # Number of known sexes associated with each individual
 nsex <- tapply(d$sex, d$uid, function(x) {
@@ -228,6 +302,10 @@ table(tapply(d$sex.ind, d$uid,
 # Tabulate sex at the individual level
 table(sex.ind, useNA="always")
 
+#------------------------------------------------
+# final integrity checks
+#------------------------------------------------
+
 # final integrity check
 stopifnot(
   anyDuplicated(d$rec_id) == 0,
@@ -242,20 +320,21 @@ stopifnot(
 
 # Capture records
 nrow(d)
-# 1113
+# 1110
 
 # Unique individuals
 length(unique(d$uid))
-# [1] 595
+# [1] 596
+
 # Capture records by species
 table(d$species)
 # blca glvo mipi mumu pego pele rano rehu sihi tast 
-# 11    3   22   14   24  848   13   15  114   49 
+#   11    3   22   14   24  845   13   15  114   49 
 
 # Individuals by species
 table(d$species[!duplicated(d$uid)])
 # blca glvo mipi mumu pego pele rano rehu sihi tast 
-# 11    3   21    7   15  413    9   14   71   31 
+#   11    3   21    7   15  414    9   14   71   31 
 
 # rename field station to field
 d$site[d$site=="field station"] <- "field"
